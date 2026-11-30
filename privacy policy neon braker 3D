@@ -1,0 +1,44 @@
+Privacy Policy for Neon Breaker 3D
+
+Effective Date: November 29, 2026
+
+This Privacy Policy explains how Neon Breaker 3D ("we", "our", or "the app", package ID: com.aistudio.neonbreaker3d.vxkrqp) handles user information when you play our mobile game.
+
+1. Information We Collect Directly
+Neon Breaker 3D does not require account registration or login, and we do not directly collect personal information such as your name, email address, phone number, contacts, photos, camera, microphone, or precise GPS location.
+
+2. Local Game Data Stored on Your Device
+All gameplay progress and preferences—including unlocked stages, star ratings, high scores, in-game coins, XP, upgrades, daily login streaks, mission progress, audio volume, haptic feedback, and graphics quality settings—are stored locally on your device using an on-device SQLite database (Room). We do not transmit or store your gameplay progress on our own servers. If you have Android Backup enabled on your device, your operating system may back up app data according to your Google account settings. You can delete all local game data at any time by clearing the app's storage in Android Settings or uninstalling the app.
+
+3. Advertising and Third-Party Data Collection (Google AdMob)
+Neon Breaker 3D uses Google AdMob (Google Mobile Ads SDK) to display banner advertisements and optional rewarded advertisements. When you use the app, Google AdMob and its advertising partners may automatically collect and share certain device and usage data to deliver, measure, and improve advertisements and prevent fraud, including:
+- Device identifiers, such as the Android Advertising ID
+- IP address (which may be used to estimate approximate/coarse location)
+- Device type, operating system version, and network connection information
+- App interaction, ad impression, ad click, and diagnostic/performance data
+
+For more information on how Google collects and processes data, please review Google's Privacy Policy:
+https://policies.google.com/privacy
+And how Google uses information from apps that use its services:
+https://policies.google.com/technologies/partner-sites
+
+4. App Permissions Used
+Neon Breaker 3D requests only the minimum permissions required to function:
+- Internet & Network State (INTERNET, ACCESS_NETWORK_STATE): Used to load advertisements via Google AdMob.
+- Vibration (VIBRATE): Used for optional tactile haptic feedback during gameplay (can be disabled in the in-game Settings).
+
+5. Your Privacy Choices and Opt-Out
+You can limit ad personalization or reset your Advertising ID at any time through your Android device settings (typically under Settings > Google > Ads or Settings > Privacy > Ads). You can also reset all local game data by clearing the app's data or uninstalling Neon Breaker 3D.
+
+6. Children's Privacy
+Neon Breaker 3D is intended for general audiences and does not knowingly collect personal information directly from children under the age of 13 (or the minimum age required in your jurisdiction). If you believe personal data has been provided improperly, please contact us so we can address it promptly.
+
+7. Data Security
+Because Neon Breaker 3D does not operate developer-hosted user accounts or cloud databases, personal data is not stored on our servers. Network communications made by the Google Mobile Ads SDK use standard encrypted (HTTPS/TLS) connections.
+
+8. Changes to This Privacy Policy
+We may update this Privacy Policy from time to time. Any updates will be posted on this page with an updated effective date.
+
+9. Contact Us
+If you have any questions about this Privacy Policy, please contact:
+Email: smsunita001@gmail.com
